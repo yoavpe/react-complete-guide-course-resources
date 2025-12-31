@@ -1,0 +1,15 @@
+header{
+  display: flex;
+  justify-content: space-around;
+  align-items: left;
+  border-bottom: #543280 1px solid;
+  flex-direction: row;
+
+}
+h1 {
+  font-size: 2.5rem;
+  color: #e5d5f7;
+  margin-bottom: 1rem;
+  text-align: center;
+  font-weight: bold;
+}
